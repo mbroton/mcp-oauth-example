@@ -1,0 +1,10 @@
+[project]
+name = "mcp-oauth-resource-server"
+version = "0.1.0"
+description = "Example MCP server (OAuth Resource Server)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.11.3",
+    "pydantic>=2.11.7",
+    "pydantic-settings>=2.10.1",
+]
